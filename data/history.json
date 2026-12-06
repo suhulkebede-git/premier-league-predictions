@@ -90,6 +90,28 @@
       "Sunderland": 4,
       "Tottenham Hotspur": 1
     },
+    "14": {
+      "AFC Bournemouth": 1,
+      "Arsenal": 0,
+      "Aston Villa": 1,
+      "Brentford": 3,
+      "Brighton & Hove Albion": 2,
+      "Chelsea": 1,
+      "Coventry City": 1,
+      "Crystal Palace": 2,
+      "Everton": 1,
+      "Fulham": 1,
+      "Hull City": 0,
+      "Ipswich Town": 1,
+      "Leeds United": 0,
+      "Liverpool": 2,
+      "Manchester City": 1,
+      "Manchester United": 2,
+      "Newcastle United": 2,
+      "Nottingham Forest": 0,
+      "Sunderland": 4,
+      "Tottenham Hotspur": 1
+    },
     "8": {
       "AFC Bournemouth": 0,
       "Arsenal": 0,
@@ -3307,6 +3329,898 @@
         "assists": 0,
         "goals": 1,
         "player": "Lucas Bergvall"
+      }
+    ],
+    "14": [
+      {
+        "assists": 0,
+        "goals": 12,
+        "player": "Erling Haaland"
+      },
+      {
+        "assists": 2,
+        "goals": 7,
+        "player": "Thierno Barry"
+      },
+      {
+        "assists": 0,
+        "goals": 7,
+        "player": "Alexander Isak"
+      },
+      {
+        "assists": 2,
+        "goals": 7,
+        "player": "Dominic Calvert-Lewin"
+      },
+      {
+        "assists": 1,
+        "goals": 6,
+        "player": "Marcus Tavernier"
+      },
+      {
+        "assists": 2,
+        "goals": 6,
+        "player": "Harvey Barnes"
+      },
+      {
+        "assists": 1,
+        "goals": 6,
+        "player": "Nicolas Jackson"
+      },
+      {
+        "assists": 5,
+        "goals": 6,
+        "player": "Evanilson"
+      },
+      {
+        "assists": 3,
+        "goals": 6,
+        "player": "Oliver McBurnie"
+      },
+      {
+        "assists": 3,
+        "goals": 5,
+        "player": "João Pedro"
+      },
+      {
+        "assists": 2,
+        "goals": 5,
+        "player": "Morgan Rogers"
+      },
+      {
+        "assists": 2,
+        "goals": 5,
+        "player": "Rayan Cherki"
+      },
+      {
+        "assists": 4,
+        "goals": 5,
+        "player": "Bruno Fernandes"
+      },
+      {
+        "assists": 1,
+        "goals": 4,
+        "player": "Kai Havertz"
+      },
+      {
+        "assists": 1,
+        "goals": 4,
+        "player": "Kiernan Dewsbury Hall"
+      },
+      {
+        "assists": 1,
+        "goals": 4,
+        "player": "Keane Lewis-Potter"
+      },
+      {
+        "assists": 4,
+        "goals": 4,
+        "player": "Pascal Groß"
+      },
+      {
+        "assists": 0,
+        "goals": 4,
+        "player": "Kevin Schade"
+      },
+      {
+        "assists": 1,
+        "goals": 4,
+        "player": "Bryan Mbeumo"
+      },
+      {
+        "assists": 0,
+        "goals": 4,
+        "player": "Alysson"
+      },
+      {
+        "assists": 3,
+        "goals": 4,
+        "player": "Mohamed Belloumi"
+      },
+      {
+        "assists": 0,
+        "goals": 4,
+        "player": "Noah Okafor"
+      },
+      {
+        "assists": 3,
+        "goals": 4,
+        "player": "Jack Rudoni"
+      },
+      {
+        "assists": 1,
+        "goals": 4,
+        "player": "Rodrigo Muniz"
+      },
+      {
+        "assists": 0,
+        "goals": 4,
+        "player": "Emanuel Emegha"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "Bukayo Saka"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Martin Ødegaard"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Emersonn"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "Vitaly Janelt"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "Jack Hinshelwood"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Dominik Szoboszlai"
+      },
+      {
+        "assists": 3,
+        "goals": 3,
+        "player": "Cole Palmer"
+      },
+      {
+        "assists": 4,
+        "goals": 3,
+        "player": "Morgan Gibbs-White"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Víctor Muñoz"
+      },
+      {
+        "assists": 3,
+        "goals": 3,
+        "player": "Pedro Neto"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Leif Davis"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Enzo Le Fée"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Jørgen Strand Larsen"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "Liam Delap"
+      },
+      {
+        "assists": 2,
+        "goals": 3,
+        "player": "Justin Kluivert"
+      },
+      {
+        "assists": 2,
+        "goals": 3,
+        "player": "Charalampos Kostoulas"
+      },
+      {
+        "assists": 1,
+        "goals": 3,
+        "player": "Yasin Ayari"
+      },
+      {
+        "assists": 2,
+        "goals": 3,
+        "player": "Thiago"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "Enzo Fernández"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "Brian Brobbey"
+      },
+      {
+        "assists": 2,
+        "goals": 3,
+        "player": "Matheus Cunha"
+      },
+      {
+        "assists": 2,
+        "goals": 3,
+        "player": "Yeremi Pino"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "James Maddison"
+      },
+      {
+        "assists": 5,
+        "goals": 3,
+        "player": "Florian Wirtz"
+      },
+      {
+        "assists": 0,
+        "goals": 3,
+        "player": "Jean-Philippe Mateta"
+      },
+      {
+        "assists": 2,
+        "goals": 2,
+        "player": "Jack Clarke"
+      },
+      {
+        "assists": 3,
+        "goals": 2,
+        "player": "Maxim De Cuyper"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "Anthony Elanga"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "Joe Willock"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "Joshua King"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Dan Ndoye"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Wilson Isidor"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Malick Yalcouyé"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Jayden Bogle"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Tyrick Mitchell"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Zian Flemming"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Igor Jesus"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Bruno Guimarães"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "Fabio Carvalho"
+      },
+      {
+        "assists": 4,
+        "goals": 2,
+        "player": "Johan Manzambi"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Jan Paul van Hecke"
+      },
+      {
+        "assists": 3,
+        "goals": 2,
+        "player": "Antoine Semenyo"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "Jordan Henderson"
+      },
+      {
+        "assists": 4,
+        "goals": 2,
+        "player": "John McGinn"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Kristoffer Ajer"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "Dominic Solanke"
+      },
+      {
+        "assists": 2,
+        "goals": 2,
+        "player": "Diego Gómez"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Noni Madueke"
+      },
+      {
+        "assists": 3,
+        "goals": 2,
+        "player": "Julio Enciso"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Gabriel Magalhães"
+      },
+      {
+        "assists": 3,
+        "goals": 2,
+        "player": "Dango Ouattara"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Tatsuhiro Sakamoto"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Taiwo Awoniyi"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Florentino"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Eberechi Eze"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "Sean Longstaff"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Callum Wilson"
+      },
+      {
+        "assists": 1,
+        "goals": 2,
+        "player": "João Gomes"
+      },
+      {
+        "assists": 2,
+        "goals": 2,
+        "player": "Brandon Thomas-Asante"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Estevao"
+      },
+      {
+        "assists": 0,
+        "goals": 2,
+        "player": "Brian Madjo"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Semi Ajayi"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Nobel Mendy"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Nilson Angulo"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Anton Stach"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Michael Kayode"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Marc Guéhi"
+      },
+      {
+        "assists": 4,
+        "goals": 1,
+        "player": "Joško Gvardiol"
+      },
+      {
+        "assists": 3,
+        "goals": 1,
+        "player": "Cody Gakpo"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Gonzalo García"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Alex Scott"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "James Tarkowski"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Liam Millar"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Yoane Wissa"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Romeo Lavia"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Chuba Akpom"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Jacob Ramsey"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Luka Vušković"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "César Palacios"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Ben Chilwell"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Tyrique George"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Benjamin Šeško"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Ainsley Maitland-Niles"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Anan Khalaili"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Lewis Dunk"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Bazoumana Touré"
+      },
+      {
+        "assists": 4,
+        "goals": 1,
+        "player": "Jaidon Anthony"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Emiliano Buendía"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Conor Gallagher"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Chema Andrés"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Lewis Hall"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Mohamed Cho"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Jay Dasilva"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "James Justin"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Riccardo Calafiori"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Jaouen Hadjam"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Ryan Sessegnon"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Abdoul Ouattara"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Dara O'Shea"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Yegor Yarmolyuk"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Joe Gelhardt"
+      },
+      {
+        "assists": 3,
+        "goals": 1,
+        "player": "Daichi Kamada"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Jefferson Lerma"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Jeremy Doku"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Sidiki Cherif"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Sven Botman"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Ellis Simms"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Stephen Mfuni"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Alex Iwobi"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Phil Foden"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Daizen Maeda"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Omar Marmoush"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Ben Davies"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Neco Williams"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Ezri Konsa"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Oscar Bobb"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Mathys Tel"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "William Osula"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Rayan"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Amine Adli"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Tim Iroegbunam"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Archie Gray"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Yann Gboho"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Jacob Murphy"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Jair Paula"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Alexis Mac Allister"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Eddie Nketiah"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Youri Tielemans"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Leon Goretzka"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Joshua Zirkzee"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Patrick Dorgu"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Elliot Anderson"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Brenden Aaronson"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Luca Williams-Barnett"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Malick Thiaw"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Rio Ngumoha"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Sorba Thomas"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Regan Slater"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Adam Wharton"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Jurrien Timber"
+      },
+      {
+        "assists": 4,
+        "goals": 1,
+        "player": "Bradley Barcola"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Ryan Yates"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Levi Colwill"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Jake O'Brien"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Luke Shaw"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Lucas Bergvall"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Moisés Caicedo"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Lucas Gourna-Douath"
+      },
+      {
+        "assists": 2,
+        "goals": 1,
+        "player": "Ibrahim M'Baye"
+      },
+      {
+        "assists": 1,
+        "goals": 1,
+        "player": "Trai Hume"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Hugo Larsson"
+      },
+      {
+        "assists": 0,
+        "goals": 1,
+        "player": "Kenny Tete"
+      },
+      {
+        "assists": 3,
+        "goals": 1,
+        "player": "Mohammed Kudus"
       }
     ],
     "8": [
